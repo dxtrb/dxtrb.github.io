@@ -1,6 +1,6 @@
 /*  JavaScript 7th Edition
     Chapter 3
-    Hands-on Project 3-3
+    Hands-on Project 3-4
 
     Filename: styles.css
 */
@@ -78,47 +78,48 @@ article {
 
 article h2 {
    font-weight: bold;
-   font-size: 24px;
+   font-size: 2em;
    padding: 10px;
 }
 
-/* table styles */
+/* review styles */
 
 table {
+   width: 450px;
    border-collapse: collapse;
-   border: 1px solid black;
-   width: 90%;
-   font-family: Segoe, "Segoe UI", "DejaVu Sans", "Trebuchet MS", Verdana, "sans-serif";
-   margin: 0 auto 20px;
+   margin: 15px auto;
+   background-color: #FFE373;
+   border-radius: 20px;
+   box-shadow: 3px 3px 20px black;
 }
 
-th, td {
-   border: 1px solid black;
-   padding: 7px;
-   vertical-align: top;
+table.prime {
+   background: url(prime.png) no-repeat top right rgba(119,223,63,1.00);
 }
 
-td {
-   background-color: white;
+table.new {
+   background: url(new.png) no-repeat top right rgba(149,239,220,1.00);
+}
+
+table caption {
+   font-size: 1.2em;
+   margin: 0 0 10px 0;
+}
+
+table tr th {
+   font-weight: bold;
    text-align: left;
+   padding: 10px 0 0 15px;
+   width: 120px;
 }
 
-td a {
-   color: blue;
+table tr td {
+   text-align: left;
+   padding: 5px 0 0 12px;
 }
 
-th {
-   background-color: black;
-   color: white;
-   text-transform: uppercase;
-   font-size: 1.1em;
+table tr:last-of-type td {
+   padding: 20px;
+   text-align: justify;
 }
-
-tr td:nth-of-type(1) {
-   width: 220px;
-   background-color: rgba(255,227,156,1.00);
-}
-
-tr td:nth-of-type(3) {
-   text-align: right;
-}
+```[cite: 8]
